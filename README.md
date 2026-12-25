@@ -2,6 +2,7 @@
   <img src="assets/app_logo.png" alt="ModAI Logo" width="120" />
   <h1>ModAI</h1>
   <p>13 dil destekli yapay zeka tabanlı akıllı gardırop ve moda asistanı</p>
+  <p><a href="https://modai-web.modai-web.workers.dev/">Canlı Web Sitesini Aç</a></p>
 </div>
 
 Bu depo projenin tanıtım vitrinidir. Mobil uygulama kaynak kodları, sunucu tarafı servisleri ve eğitilmiş model ağırlıkları özel bir depoda tutulmaktadır.
@@ -35,4 +36,4 @@ Proje TÜBİTAK 2209-A Üniversite Öğrencileri Araştırma Projeleri Desteklem
 
 ## Erişim ve Lisans
 
-Bu depoda yalnızca proje özeti ve tanıtım görselleri bulunur. Demo veya iş birliği talepleri için GitHub profili üzerinden iletişime geçebilirsiniz. Tüm hakları saklıdır.
+Bu depoda yalnızca proje özeti ve tanıtım görselleri bulunur. Canlı tanıtım ve etkileşimli önizleme için [modai-web.modai-web.workers.dev](https://modai-web.modai-web.workers.dev/) adresini ziyaret edebilir, demo veya iş birliği talepleri için [iletişim sayfası](https://modai-web.modai-web.workers.dev/iletisim.html) ya da GitHub profili üzerinden ulaşabilirsiniz. Tüm hakları saklıdır.
